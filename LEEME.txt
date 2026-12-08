@@ -1,0 +1,18 @@
+DENTALAB - SITIO WEB
+
+ARCHIVOS
+- index.html: estructura y contenido de la página.
+- styles.css: estilos, colores y diseño adaptable.
+- script.js: menú móvil, formulario de WhatsApp y animaciones.
+- Imagenes/: coloca aquí las 13 fotografías indicadas en Imagenes/LEEME.txt.
+
+PARA PUBLICAR EN GITHUB PAGES
+1. Descomprime este ZIP.
+2. Sube index.html, styles.css, script.js y la carpeta Imagenes completa al repositorio.
+3. En GitHub abre Settings > Pages.
+4. En Build and deployment selecciona "Deploy from a branch".
+5. Selecciona la rama "main" y la carpeta "/ (root)"; guarda.
+6. Espera a que GitHub Pages publique el sitio.
+
+CONTACTO
+El formulario y los botones de WhatsApp están configurados con el número proporcionado: 55 2509 2162.
